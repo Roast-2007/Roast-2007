@@ -1,11 +1,5 @@
 <div align="center">
 
-<!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=220&section=header&text=Roast&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Student%20%7C%20Indie%20Game%20Developer&descSize=18&descAlignY=62&descColor=c4b5fd" width="100%"/>
-
-<!-- Typing SVG tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+Dot+Tile...;Exploring+Embedded+Development;Learning+Unity+Engine;PHP+C+TypeScript+HTML" alt="Typing SVG" />
-
 <br/>
 
 <!-- Badges row -->
